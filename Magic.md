@@ -1,0 +1,1 @@
+Each faction has its own Magic Book.
